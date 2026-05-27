@@ -16,9 +16,9 @@ Supports Claude Code, Codex, Gemini CLI, Cursor, Copilot, OpenCode, and a dozen 
 
 ## Get started
 
-\`\`\`bash
+```bash
 curl -fsSL https://raw.githubusercontent.com/agent-of-empires/agent-of-empires/main/scripts/install.sh | bash
-\`\`\`
+```
 
 Or `brew install aoe` / `nix run github:agent-of-empires/agent-of-empires`. Full instructions in the [installation guide](https://www.agent-of-empires.com/docs/installation/).
 
