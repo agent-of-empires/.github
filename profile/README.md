@@ -28,11 +28,6 @@ Or `brew install aoe` / `nix run github:agent-of-empires/agent-of-empires`. Full
 - **YouTube**: [@agent-of-empires](https://www.youtube.com/@agent-of-empires) for demos and walkthroughs
 - **Issues and PRs**: [main repo issues](https://github.com/agent-of-empires/agent-of-empires/issues)
 
-## Project history
-
-Started in 2025 by [Nate Brake](https://x.com/natebrake) (Machine Learning Engineer at [Mozilla.ai](https://www.mozilla.ai/)) as a side project for managing multiple Claude Code sessions in
-parallel. Grown into a community-maintained project with contributions from 60+ developers across the world.
-
 ## License
 
 MIT. See [LICENSE](https://github.com/agent-of-empires/agent-of-empires/blob/main/LICENSE)
